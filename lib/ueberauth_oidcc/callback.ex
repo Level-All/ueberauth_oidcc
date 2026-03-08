@@ -220,7 +220,7 @@ defmodule UeberauthOidcc.Callback do
       ^uri ->
         :ok
 
-      actual_uri ->
+      _actual_uri ->
         :ok
     end
   end
